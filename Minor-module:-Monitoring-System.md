@@ -20,8 +20,8 @@ This minor module aims to establish a robust monitoring infrastructure using Pro
 
 Each container of the project that will be monitored by Prometheus should "expose" an endpoint that will be read by Prometheus. To achieve that, most of the containers will need to use specific libraries to collect the metrics, and Prometheus Client that will expose these data to the Prometheus container.
 
-Prometheus is a separate container.
-Grafana is a separate container. It doesn't interact with anything
+**Prometheus is a separate container.** It collects data from multiple containers (TBD).  
+**Grafana is a separate container.** It doesn't interact with anything except Prometheus.
 
 What exact data will Prometheus collect is TBD until the whole microservice architecture of the project is finalized.
 
