@@ -23,6 +23,7 @@ Welcome to the transcendence wiki!
 | 🟡 | [Monitoring system](wiki/Minor-module:-Monitoring-System)         	|        	|                    	|
 | 🟡 | All devices               	|        	|                    	|
 | 🟡 | Mul. browsers support     	|        	|                    	|
+| 🟡 | Multiple languages support    	|        	|                    	|
 | 🔴 | **Server-side Pong**         	|        	|                    	|
 | 🔴 | **CLI gameplay**             	|        	|                    	|
 
